@@ -2,6 +2,65 @@ This is a new [**React Native**](https://reactnative.dev) project, bootstrapped 
 
 # Getting Started
 
+Movie Tv App in Reat native 
+
+```
+MovieTVApp/
+│
+├── android/                # Android native files (auto-generated)
+├── ios/                    # iOS files (ignore for TV)
+├── app.json
+├── package.json
+├── index.js
+├── babel.config.js
+│
+├── src/                    # All your app logic & assets here
+│   │
+│   ├── apis/               # 🔗 API-related files
+│   │   ├── API_KEY.js
+│   │   ├── BASE_URL.js
+│   │   ├── ACCESS_TOKEN.js
+│   │   └── tmdb.js         # (the file you just shared 👈)
+│   │
+│   ├── components/         # ⚙️ Reusable UI components
+│   │   ├── MovieCard.js
+│   │   ├── HorizontalList.js
+│   │   ├── Loader.js
+│   │   └── ErrorMessage.js
+│   │
+│   ├── screens/            # 📺 Main app screens
+│   │   ├── HomeScreen.js
+│   │   ├── DetailsScreen.js
+│   │   ├── SearchScreen.js
+│   │   ├── NowPlayingScreen.js
+│   │   └── FavoritesScreen.js
+│   │
+│   ├── navigation/         # 🧭 Navigation setup
+│   │   ├── AppNavigator.js
+│   │   └── TVNavigation.js
+│   │
+│   ├── constant/           # 🎨 Colors, fonts, and themes
+│   │   ├── Colors.js
+│   │   ├── Fonts.js
+│   │   └── useTheme.js
+│   │
+│   ├── assets/             # 🖼️ Images, icons, fonts
+│   │   ├── images/
+│   │   ├── icons/
+│   │   └── fonts/
+│   │
+│   ├── hooks/              # 🧠 Custom React hooks
+│   │   ├── useFetchMovies.js
+│   │   └── useTVNavigation.js
+│   │
+│   └── utils/              # 🧰 Helper functions, constants
+│       ├── helpers.js
+│       └── formatters.js
+│
+└── README.md
+
+```
+
 > **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
 
 ## Step 1: Start Metro
